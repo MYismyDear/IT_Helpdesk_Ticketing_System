@@ -112,3 +112,13 @@ If deploying directly on a bare-metal/VM Apache server with PHP 8.6.x and MySQL 
 
 - Entity-Relationship Diagram & Schema Reference: [`database/ERD.md`](database/ERD.md)
 - Functional & OWASP Security Test Report (`20/20` Passing): [`tests/TEST_REPORT.md`](tests/TEST_REPORT.md)
+
+---
+
+## License
+
+This repository is provided for learning, reference, and non-commercial use only, under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](LICENSE).
+
+You are free to read, study, and adapt the code for non-commercial purposes with attribution. **Commercial use is not permitted** without prior written permission from the author.
+
+See the [LICENSE](LICENSE) file for the full terms.
