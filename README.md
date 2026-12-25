@@ -5,7 +5,8 @@
 A complete, modular, security-hardened corporate **IT Helpdesk and Equipment Ticketing System** built with **PHP 8.6.0**, **MySQL 8.0**, **PDO**, **Composer**, **Apache HTTP Server**, **Bootstrap 5**, and **Chart.js**.
 
 ---
-<img width="1206" height="717" alt="image" src="https://github.com/user-attachments/assets/b4d0c2b6-e3d7-4017-b080-d09436434822" />
+<img width="1147" height="703" alt="image" src="https://github.com/user-attachments/assets/cc992300-dcf8-4a72-a801-edab06670da2" />
+
 ---
 <img width="1862" height="1012" alt="image" src="https://github.com/user-attachments/assets/e2312646-6da1-4705-bb0b-8749b6942b60" />
 ---
